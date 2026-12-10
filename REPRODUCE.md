@@ -13,4 +13,4 @@
    their folders. Leyes go in `leyes/<año>/<numero>/` (by SINALEVI's date of the norm); `data/paths.json` maps the
    folders used before 2026-11-26 (`leyes/<numero>/`) to the current ones.
 
-No AI model runs when these files are built. The build code was written by Claude Code (Claude Opus 5.5).
+No AI model runs when these files are built. The build code was written by an AI model (an AI model).
